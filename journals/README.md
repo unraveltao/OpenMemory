@@ -6,9 +6,11 @@ Public entries are listed below, newest first.
 
 - Keep one Markdown file per local calendar date at `journals/YYYY/MM/DD.md`. Zero-pad the month and day.
 - Example path: `journals/2026/01/05.md`. This is a path example, not an entry.
-- Start the entry with a heading that includes the date; add a short title if useful.
+- Start each entry with YAML front matter containing `title`, `date` (YYYY-MM-DD), and `summary`. Review the summary for privacy as well as the body. Follow with an H1 heading `YYYY-MM-DD / Title`.
+- Keep private review status out of public metadata.
 - Keep private originals outside the repository. Apply the [privacy boundaries](../README.md#privacy-boundaries) before adding an entry or linking any attachment.
 
 ## Entries
 
+- [2026-12-08 — 建立联系，明确边界](2026/12/08.md)
 - [2026-12-07 — 从积累走向创造](2026/12/07.md)
