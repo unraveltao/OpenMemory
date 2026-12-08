@@ -1,6 +1,6 @@
 # Journal Index
 
-No public entries yet. When an entry is intentionally published, add a dated link here, newest first.
+Public entries are listed below, newest first.
 
 ## File convention
 
@@ -11,4 +11,4 @@ No public entries yet. When an entry is intentionally published, add a dated lin
 
 ## Entries
 
-<!-- Add an entry as: - [YYYY-MM-DD — Title](YYYY/MM/DD.md) -->
+- [2026-12-07 — 从积累走向创造](2026/12/07.md)
