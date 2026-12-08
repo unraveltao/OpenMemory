@@ -17,4 +17,4 @@ Check the staged diff before committing. A `.gitignore` is only a guardrail; it 
 
 ## V0.1 scope
 
-This release contains only the archive structure and publishing conventions. It includes no personal entries and no automatic synchronization.
+The archive contains deliberately selected public journal entries and publishing conventions. It has no automatic synchronization. See the [journal index](journals/README.md).
