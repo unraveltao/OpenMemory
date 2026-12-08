@@ -1,0 +1,11 @@
+# Local drafts; keep real private journals outside this repository.
+/private/
+/drafts/
+*.private.md
+
+# Local environment and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+Desktop.ini
