@@ -1,0 +1,49 @@
+name: Publish public journal feed
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'journals/**'
+      - 'scripts/recent.mjs'
+      - 'tests/recent.test.mjs'
+      - '.github/workflows/recent.yml'
+  schedule:
+    - cron: '13 16 * * *' # 00:13 in Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: journal-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node --test tests/recent.test.mjs
+      - run: node scripts/recent.mjs _site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
