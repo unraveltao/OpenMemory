@@ -12,6 +12,7 @@ Public entries are listed below, newest first.
 
 ## Entries
 
+- [2026-12-13 — 寻找蜕变](2026/12/13.md)
 - [2026-12-12 — 让思想自然生长](2026/12/12.md)
 - [2026-12-11 — Play the World](2026/12/11.md)
 - [2026-12-10 — 乱中有序](2026/12/10.md)
