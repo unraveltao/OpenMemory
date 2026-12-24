@@ -13,7 +13,7 @@ export function dates(now) {
     new Date(Date.parse(today) - i * 86400000).toISOString().slice(0, 10));
 }
 
-function rows(text, heading, pattern) {
+export function rows(text, heading, pattern) {
   const lines = text.split('\n');
   const start = lines.indexOf('## ' + heading);
   assert(start >= 0 && lines.lastIndexOf('## ' + heading) === start, 'Expected one ' + heading);
@@ -31,7 +31,7 @@ function rows(text, heading, pattern) {
   return result;
 }
 
-function entry(text, date, label) {
+export function entry(text, date, label) {
   const parts = /^---\n([\s\S]*?)\n---\n+#[ \t]+([^\n]+)\n+([\s\S]+)$/.exec(text);
   assert(parts, 'Invalid front matter or H1 for ' + date);
   const meta = Object.create(null);
